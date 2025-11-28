@@ -21,7 +21,7 @@ const reset=()=>{
   return (
     <>
      <h1 className="text-3xl text-center my-10 font-mono font-medium ">This is a counter app</h1>
-     <span onClick={()=>{reset()}} className="flex justify-center text-4xl hover:animate-bounce"><RiResetRightFill/></span>
+     <span onClick={()=>{reset()}} className="flex justify-center text-4xl "><RiResetRightFill/></span>
      <section className="flex  text-9xl justify-between mx-10 h-80 items-center">
 
       <div> <button onClick={()=>{decrement(1)}}  className="cursor-pointer w-8 h-8 flex items-center justify-center 
